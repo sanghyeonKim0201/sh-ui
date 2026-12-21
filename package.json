@@ -22,8 +22,8 @@
     "showcase:mac": "cd apps/showcase && flutter run -d macos"
   },
   "devDependencies": {
-    "prettier": "^3.10.2",
-    "turbo": "^2.11.14",
+    "prettier": "^3.10.3",
+    "turbo": "^2.11.17",
     "typescript": "^5.9.0",
     "zod": "^4.6.7"
   },
